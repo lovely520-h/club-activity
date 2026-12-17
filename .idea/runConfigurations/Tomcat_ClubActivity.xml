@@ -1,0 +1,17 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Tomcat: club-activity" type="TomcatRunConfiguration" factoryName="Tomcat Local" SERVER_NAME="Tomcat 9.0.124">
+    <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="false" />
+    <option name="MAIN_CLASS_NAME" value="" />
+    <module name="ClubActivitySystem" />
+    <option name="VM_PARAMETERS" value="" />
+    <option name="PROGRAM_PARAMETERS" value="" />
+    <option name="WEBAPP" value="file://$PROJECT_DIR$/src/main/webapp" />
+    <option name="CONTEXT_PATH" value="/club-activity" />
+    <option name="DEPLOYMENT_SOURCE" value="file://$PROJECT_DIR$/target/club-activity.war" />
+    <option name="UPDATE_METHOD" value="Update classes and resources" />
+    <option name="SERVER_NAME" value="Tomcat 9.0.124" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

@@ -1,0 +1,22 @@
+# Maven 构建产物（不需要提交）
+target/
+*.war
+
+# 编译输出
+*.class
+
+# IDE 个人配置（保留 Tomcat 运行配置等共享文件）
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/shelf/
+*.iml.bak
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 日志与临时文件
+*.log
+*.tmp
+*.swp
