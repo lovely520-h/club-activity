@@ -8,6 +8,7 @@ target/
 # IDE 个人配置（保留 Tomcat 运行配置等共享文件）
 .idea/workspace.xml
 .idea/tasks.xml
+.idea/vcs.xml
 .idea/shelf/
 *.iml.bak
 
